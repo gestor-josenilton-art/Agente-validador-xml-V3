@@ -1,0 +1,10 @@
+{
+  "users": {
+    "admin": {
+      "password_hash": "pbkdf2_sha256$200000$5zu0PfoL9jhnJs11LZcwQg==$j4VucSM9sd7KpRxxb6Zf3jYMEIHFxM2KxRMe0cPMavM=",
+      "role": "admin",
+      "active": true,
+      "created_at": "2026-01-02T04:52:31.922460Z"
+    }
+  }
+}
